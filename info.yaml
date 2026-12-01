@@ -1,10 +1,10 @@
 
 # Tiny Tapeout project information
 project:
-  title:        "DOTTEE VGA demo (TTGF26a)"
+  title:        "DOTTEE VGA demo (TTGF26a/TTBOAT26a)"
   author:       "algofoogle (Anton Maurovic)"
   discord:      "algofoogle"
-  description:  "DOTTEE: Pretty little 1-tile Tiny Tapeout ASIC demo (TTGF26a version)"
+  description:  "DOTTEE: Pretty little 1-tile Tiny Tapeout ASIC demo (TTGF26a/TTBOAT26a version)"
   language:     Verilog
   clock_hz:     25_175_000       # Clock frequency in Hz (or 0 if not applicable)
 
