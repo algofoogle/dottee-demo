@@ -24,7 +24,7 @@ jobs:
       # flow in the 'Build GDS' step.
       - name: LibreLane overview
         id: librelane_overview
-        uses: algofoogle/action-log-monitor@v0p4
+        uses: algofoogle/action-log-monitor@v0p5
         background: true
         continue-on-error: true
         with:
@@ -38,7 +38,7 @@ jobs:
       # than the full 'Build GDS' job's log output:
       - name: LibreLane detailed tool progress
         id: librelane_tools
-        uses: algofoogle/action-log-monitor@v0p4
+        uses: algofoogle/action-log-monitor@v0p5
         background: true
         continue-on-error: true
         with:
@@ -50,7 +50,7 @@ jobs:
       # it's been doing it (and how many lines it has racked up in its log)
       - name: LibreLane step summary
         id: librelane_steps
-        uses: algofoogle/action-log-monitor@v0p4
+        uses: algofoogle/action-log-monitor@v0p5
         background: true
         continue-on-error: true
         with:
